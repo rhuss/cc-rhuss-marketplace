@@ -78,7 +78,7 @@ Round up stray agent sessions. After days of work, Corgi workspaces fill up with
 
 ### ✍️ prose
 
-Write natural, human-sounding prose with AI pattern detection, voice profiles, and style enforcement. Catches and removes 24 categories of AI writing indicators to produce authentic content.
+Write natural, human-sounding prose with AI pattern detection, voice profiles, and style enforcement. Finds typical AI idioms and rewrites them without changing what the text says.
 
 **How it works:**
 1. Initialize style configuration with /prose:init
